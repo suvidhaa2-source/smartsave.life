@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:views="clr-namespace:QashqaiObdDiag.Views"
+       x:Class="QashqaiObdDiag.AppShell"
+       Shell.BackgroundColor="#0D1117"
+       Shell.ForegroundColor="#E6EDF3"
+       Shell.TitleColor="#E6EDF3"
+       Shell.TabBarBackgroundColor="#161B22"
+       Shell.TabBarForegroundColor="#58A6FF"
+       Shell.TabBarUnselectedColor="#8B949E">
+
+    <TabBar>
+        <ShellContent Title="Connect" Route="connect" ContentTemplate="{DataTemplate views:ConnectionPage}" />
+        <ShellContent Title="Live Data" Route="live" ContentTemplate="{DataTemplate views:LiveTelemetryPage}" />
+        <ShellContent Title="Faults &amp; Fixes" Route="faults" ContentTemplate="{DataTemplate views:FaultsPage}" />
+    </TabBar>
+</Shell>
